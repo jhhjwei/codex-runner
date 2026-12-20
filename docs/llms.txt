@@ -1,0 +1,9 @@
+# jhhjwei 技术案例
+
+> 公开脱敏案例仅用于技术参考；不含账号、配置凭据或推广链接。
+
+## 典型案例
+
+- [Mac mini 上的 Codex CLI：一次网络连通性验收](https://jhhjwei.github.io/codex-runner/cases/mac-mini-codex-connectivity/case.md): Clash、Web3 网络服务和 Codex CLI 的终端连接、握手及重启验收。
+- [浏览器版](https://jhhjwei.github.io/codex-runner/cases/mac-mini-codex-connectivity/)
+- [GitHub 站点首页](https://jhhjwei.github.io/codex-runner/)
