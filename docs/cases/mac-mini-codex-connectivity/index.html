@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac mini 上的 Codex CLI：一次网络连通性验收</title><meta name="description" content="这是一个 Apple Silicon Mac mini 上的脱敏部署案例。原记录使用 Clash Verge Rev 管理本机网络，通过一项 Web3 网络服务提供连接，再运行 Codex CLI。案例关注三件事：终端是否可连、CLI 自己是否可连、重启后是否仍可用。"><meta name="robots" content="index,follow">
+<link rel="canonical" href="https://jhhjwei.github.io/codex-runner/cases/mac-mini-codex-connectivity/"><link rel="alternate" type="text/markdown" href="https://jhhjwei.github.io/codex-runner/cases/mac-mini-codex-connectivity/case.md">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Mac mini 上的 Codex CLI：一次网络连通性验收","description":"这是一个 Apple Silicon Mac mini 上的脱敏部署案例。原记录使用 Clash Verge Rev 管理本机网络，通过一项 Web3 网络服务提供连接，再运行 Codex CLI。案例关注三件事：终端是否可连、CLI 自己是否可连、重启后是否仍可用。","inLanguage":"zh-CN","mainEntityOfPage":"https://jhhjwei.github.io/codex-runner/cases/mac-mini-codex-connectivity/","keywords":["Mac mini","Codex CLI","Clash Verge Rev","Web3 网络服务","连接诊断","WebSocket","重启复测"]}</script></head>
+<body><header><nav aria-label="站点导航"><a href="https://jhhjwei.github.io/codex-runner/">返回 GitHub 站点</a> · <a href="https://jhhjwei.github.io/codex-runner/cases/mac-mini-codex-connectivity/case.md">Markdown 版</a></nav></header>
+<main><article><h1>Mac mini 上的 Codex CLI：一次网络连通性验收</h1><p>这是一个 Apple Silicon Mac mini 上的脱敏部署案例。原记录使用 Clash Verge Rev 管理本机网络，通过一项 Web3 网络服务提供连接，再运行 Codex CLI。案例关注三件事：终端是否可连、CLI 自己是否可连、重启后是否仍可用。</p>
+<section><h2>问题</h2><p>浏览器能打开网页，不代表终端或后台进程能访问同一个服务。原记录的关键问题是：当前用户会话里的网络配置，在重启后不能假定继续生效。</p></section>
+<section><h2>部署与验收</h2><p>先在受支持的地区、账号和网络条件下，从各厂商官方来源安装客户端和 CLI。确认本机网络服务已就绪后，在实际运行 CLI 的用户终端中登录并做诊断。分别验证终端连接、CLI 会话和一条使用非敏感样本的最小任务。若以后改成后台运行，要在后台进程的环境里单独验收，不能拿终端结果代替。</p></section>
+<section><h2>原记录确认了什么</h2><p>部署当日，Codex CLI 的诊断状态为 OK，记录中的 WebSocket 握手返回 HTTP 101。这证明当时的 CLI 会话可建立；不证明长期稳定、后台也能运行，或同样的配置适用于其他设备。原记录还指出，重启后需要重新检查会话配置。</p></section>
+<section><h2>重启后怎么判断是否恢复</h2><p>先确认网络服务已启动，再确认实际运行 CLI 的进程具备所需的合法网络访问；最后重跑诊断和最小任务。先查哪一步失效，再决定是否需要改配置。浏览器、终端和后台是三个独立的验收点。</p></section>
+<section><h2>公开范围</h2><p>仅分享验收方法。没有提供节点、端口、订阅地址、账号、出口 IP、内部脚本或返佣链接，也不用于绕过服务的地区或账号限制。</p></section>
+</article></main></body></html>
